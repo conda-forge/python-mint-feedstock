@@ -1,4 +1,4 @@
-{% set version = "1.37.0" %}
+{% set version = "1.37.1" %}
 
 package:
   name: python-mint
@@ -6,10 +6,10 @@ package:
 
 source:
   url: https://github.com/pletzer/mint/archive/v{{ version }}.tar.gz
-  sha256: 8a42e9be8211fc88d22ea031ce90708981a2e078534f4a9dc54715425e2f88ee
+  sha256: 4e6a8200329d21eb3494af7206979581887f653cff0674f51657284c257c7a0e
 
 build:
-  number: 2
+  number: 0
   skip: true  # [win or py<312]
   script: {{ PYTHON }} -m pip install . --no-deps --no-build-isolation -vvv
 
